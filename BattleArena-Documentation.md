@@ -8,9 +8,9 @@
 
  Prog101
 
-## Requirements Documentation
+## I. Requirements Documentation
 
-**I**. Description of problem
+**1**. Description of problem
 
   **Name**: Battle Arena Game
   
@@ -35,3 +35,21 @@
 - If all heroes in a team have died, a ‘Game Over’ message is written to the console. This message will say which team has won.
 - The game is paused until the user presses ‘enter’.
 - If the game is not over, the loop begins again.
+  
+## 1.1 Input Information
+
+N/A
+
+## 1.3 Output Information
+
+The output will have two heros from a movie fight each other and will output there health, power and the heros name all at once and will come out with someone dead and a winner.
+
+## 1.4 User Interface Information
+
+- The only source of interaction the user needs to do is just press continue to restart and debug again to see who will win next.
+
+![User Interface gif](https://media.giphy.com/media/238t2sv5JBDdNQFxuM/giphy.gif)
+
+## Design Documenatation
+
+**1**.  
