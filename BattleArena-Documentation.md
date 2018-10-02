@@ -53,4 +53,5 @@ The output will have two heros from a movie fight each other and will output the
 # Design Documentation
 
 **1**.  System Architecture Description
+Click here to view PDF architecture
 file:///C:/Users/jordo/AppData/Local/Packages/Microsoft.MicrosoftEdge_8wekyb3d8bbwe/TempState/Downloads/Untitled%20presentation.pdf
