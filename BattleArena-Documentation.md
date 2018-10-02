@@ -50,6 +50,6 @@ The output will have two heros from a movie fight each other and will output the
 
 ![User Interface gif](https://media.giphy.com/media/238t2sv5JBDdNQFxuM/giphy.gif)
 
-## Design Documentation
+# Design Documentation
 
 **1**.  System Architecture Description
