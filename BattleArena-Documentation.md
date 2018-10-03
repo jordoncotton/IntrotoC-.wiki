@@ -16,7 +16,7 @@
   
   **Problem statement**:
 
-   - Design a solution that takes in stack classes to create two heroes Battling against one another.
+- Design a solution that takes in stack classes to create two heroes Battling against one another.
   
   **Problem Specification**:
 
@@ -41,7 +41,7 @@
 
 ## 1.3 Output Information
 
-   - The output will have two heros from a movie fight each other and will output there health, power and the heros name all at once and will come out with someone dead and a winner.
+- The output will have two heros from a movie fight each other and will output there health, power and the heros name all at once and will come out with someone dead and a winner.
 
 ## 1.4 User Interface Information
 
@@ -49,144 +49,137 @@
 
 ![User Interface gif](https://media.giphy.com/media/238t2sv5JBDdNQFxuM/giphy.gif)
 
-# Design Documentation
+## Design Documentation
 
 ### **1**.  System Architecture Description
 
-![alt text] (file:///C:/Users/jordo/AppData/Local/Packages/Microsoft.MicrosoftEdge_8wekyb3d8bbwe/TempState/Downloads/Untitled%20presentation.pdf)
+![alt text](https://media.giphy.com/media/27IQDNMkXVrPUfygYf/giphy.gif)
 
 ### **2**. Information about the objects
 
 #### *Class Information*
 
-   - **Name**: Hero
+- **Name**: Hero
 
-   - **Description**: Takes in data for both "Heroes" and allows them to battle.
+  - **Description**: Takes in data for both "Heroes" and allows them to battle.
 
-   - **Base Class**: N/A
+  - **Base Class**: N/A
 
 ## Class Attributes
 
 **Name**: mHealth
 
-   - **Description**: Allows the heros to be leveled evenly out from start (fighting and having 100 HP) and having the ability to win or lose.
+- **Description**: Allows the heros to be leveled evenly out from start (fighting and having 100 HP) and having the ability to win or lose.
 
-   - **Type**: int
+  - **Type**: int
 
-   - **Range of Acceptable Values**: int values
+  - **Range of Acceptable Values**: int values
 
 **Name**: mPower
 
-   - **Description**: Allows the hero to generate a ability, randomly to do certain amounts of damage to the other hero.
+- **Description**: Allows the hero to generate a ability, randomly to do certain amounts of damage to the other hero.
 
-   - **Type**: int
+  - **Type**: int
 
-   - **Range of Acceptable Values**: int values
+  - **Range of Acceptable Values**: int values
 
 **Name**: mName
 
-   - **Description**: The Heros name.
+- **Description**: The Heros name.
 
-   - **Type**: const char
+  - **Type**: const char
 
-   - **Range of Acceptable Values**: char values
+  - **Range of Acceptable Values**: char values
 
-## Class Operations 
+## Class Operations
 
 **Prototype**: Fight(Hero&): void
 
-   - **Description**: Allows the Hero to be assigned to another hero to fight the opponent "hero" and then will call the "TakeDamage" function.
+- **Description**: Allows the Hero to be assigned to another hero to fight the opponent "hero" and then will call the "TakeDamage" function.
 
-   - **Pre-conditions**: Two Heros are alive and will be entitled to the Fight and Battle function.
+  - **Pre-conditions**: Two Heros are alive and will be entitled to the Fight and Battle function.
 
-   - **Post-conditions**: Both heros will Fight until either one is no longer alive.
+  - **Post-conditions**: Both heros will Fight until either one is no longer alive.
 
-   - **Visibility**: Public
+  - **Visibility**: Public
 
 **Prototype**: TakeDamage(int): void
 
-   - **Description**: Takes away one heros HP from the int value of power.
+- **Description**: Takes away one heros HP from the int value of power.
 
-   - **Pre-conditions**: Two Heros are alive and will be entitled to the Fight and Battle function.
+  - **Pre-conditions**: Two Heros are alive and will be entitled to the Fight and Battle function.
 
-   - **Post-conditions**: The Heros HP will lessen by the power value 
-   
-   - **Visibility**: Public
+  - **Post-conditions**: The Heros HP will lessen by the power value
 
-   - **Name**: Stack
+  - **Visibility**: Public
 
-   - **Description**: Chooses a stack to carry the fighters in and puts them in a winner & loser spot.
+  - **Name**: Stack
 
-   - **Base Class**: NA
+  - **Description**: Chooses a stack to carry the fighters in and puts them in a winner & loser spot.
 
-## Class Attributes 
+  - **Base Class**: NA
 
-**Name**: mData[20]; 
+## Class Attribute
 
-   - **Description**: Stack Array that carries the Heros
+**Name**: mData[20];
 
-   - **Type**: Hero*
+- **Description**: Stack Array that carries the Heros
 
-   - **Range of Acceptable Values**: Both Heros
+  - **Type**: Hero*
 
-**Name**: mCount 
+  - **Range of Acceptable Values**: Both Heros
 
-   - **Description**: To keep trace of the current place in the array
+**Name**: mCount
 
-   - **Type**: int
+- **Description**: To keep trace of the current place in the array
 
-   - **Range of Acceptable Values**: int values from 0 to 20
+  - **Type**: int
 
-## Class Operations 
+  - **Range of Acceptable Values**: int values from 0 to 20
+  
+## Class Operation
 
-**Prototype**: Stack() 
+**Prototype**: Stack()
 
-   - **Description**: A function to position mCount to 0
+- **Description**: A function to position mCount to 0
 
-   - **Pre-Conditions**: New case of Stack is being designed
+  - **Pre-Conditions**: New case of Stack is being designed
 
-   - **Post-Conditions**: New Stack is designed, with mCount positioned to 0
+  - **Post-Conditions**: New Stack is designed, with mCount positioned to 0
 
-   - **Visibility**: Public
+  - **Visibility**: Public
 
-**Prototype**: bool Pop(); 
+**Prototype**: bool Pop();
 
-   - **Description**: Removes the top of the Stack and lessens mCount
+- **Description**: Removes the top of the Stack and lessens mCount
 
-   - **Pre-Conditions**: Stack is in and calls the function
+  - **Pre-Conditions**: Stack is in and calls the function
 
-   - **Post-Conditions**: Remove the Hero at the top of the stack, lessen mCount
+  - **Post-Conditions**: Remove the Hero at the top of the stack, lessen mCount
 
-   - **Visibility**: Public
+  - **Visibility**: Public
 
 **Prototype**: bool Push(Hero* h)
 
-   - **Description**: Pushes a certain Hero to the top of the Stack calling the function
+- **Description**: Pushes a certain Hero to the top of the Stack calling the function
 
-   - **Pre-Conditions**: A Hero and a Stack is in.
+  - **Pre-Conditions**: A Hero and a Stack is in.
 
-   - **Post-Conditions**: A certain hero is on top of the stack
+  - **Post-Conditions**: A certain hero is on top of the stack
 
-   - **Visibility**: Public
+  - **Visibility**: Public
 
-**Name**: Game 
+**Name**: Game
 
    **Prototype**: Battle (Hero&, Hero&): Hero
 
-   - **Description**: Designs a stack to carry the fighters on both sides including the winner & loser spot.
+- **Description**: Designs a stack to carry the fighters on both sides including the winner & loser spot.
+  - **Base Class**: NA
 
-   - **Base Class**: NA
+  - **Type**: Hero
 
-   - **Type**: Hero
+  - **Pre-Conditions**: Two Heroes exist
 
-   - **Pre-Conditions**: Two Heroes exist
+  - **Post-Conditions**: New Resolution is created, storing winner and loser
 
-   - **Post-Conditions**: New Resolution is created, storing winner and loser
-
-   - **Visibility**: Public
-
-
-
-
-
-
+  - **Visibility**: Public
